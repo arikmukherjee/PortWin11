@@ -79,7 +79,7 @@ No build tools, no frameworks, no dependencies — just open `index.html` in a b
 ## Getting Started
 
 ```bash
-git clone https://github.com/your-username/PortWin11.git
+git clone https://github.com/arikmukherjee/PortWin11.git
 cd PortWin11
 open index.html   # or just drag it into your browser
 ```
